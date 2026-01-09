@@ -1,0 +1,5 @@
+{
+  "name": "Subtitle Pro: SRT AI Reviewer",
+  "description": "An AI-powered professional subtitle review tool that creates intermediate scripts and industry-standard SRT files from scripts and audio using Gemini 3.",
+  "requestFramePermissions": []
+}
